@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ramos Soluções Financeiras</title>
+<meta name="description" content="Ramos Soluções Financeiras – Crédito, financiamentos e consultoria financeira com segurança e agilidade." />
+
+<style>
+:root {
+  --red: #d71920;
+  --dark: #1f2933;
+  --gray: #6b7280;
+  --light: #f9fafb;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.header-content img {
+  height: 110px;
+}
+
+.btn {
+  background: var(--red);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.hero {
+  background: linear-gradient(135deg, #d71920, #b9151b);
+  color: var(--white);
+  padding: 100px 20px;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  gap: 40px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+section {
+  padding: 80px 20px;
+}
+
+.services-grid {
+  display: grid;
+  gap: 30px;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 35px 25px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+form {
+  max-width: 700px;
+  margin: auto;
+  display: grid;
+  gap: 18px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+label {
+  font-weight: bold;
+}
+
+footer {
+  background: var(--white);
+  text-align: center;
+  padding: 20px;
+  color: var(--gray);
+  border-top: 1px solid #e5e7eb;
+}
+
+/* BOTÕES FLUTUANTES */
+.floating-btn {
+  position: fixed;
+  right: 20px;
+  padding: 14px 18px;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  z-index: 999;
+}
+
+.whatsapp {
+  background: #25d366;
+  bottom: 20px;
+}
+
+.levantamento-btn {
+  background: var(--red);
+  bottom: 80px;
+}
+
+@media (min-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container header-content">
+    <img src="ramos-logo.png" alt="Ramos Soluções Financeiras">
+    <div>
+      <a href="#servicos" class="btn">Nossos Serviços</a>
+      <a href="#levantamento" class="btn">Levantamento</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div>
+      <h1>Ramos Soluções Financeiras</h1>
+      <p>Crédito, financiamentos e consultoria financeira com segurança, transparência e rapidez.</p>
+      <a href="#atendimento" class="btn">Solicite seu Atendimento</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:50px;">Nossos Serviços</h2>
+    <div class="services-grid">
+      <div class="card">
+        <h3>Crédito Personalizado</h3>
+        <p>Opções de crédito ajustadas ao seu perfil financeiro.</p>
+      </div>
+      <div class="card">
+        <h3>Financiamentos</h3>
+        <p>Soluções rápidas para veículos, imóveis e projetos.</p>
+      </div>
+      <div class="card">
+        <h3>Consultoria Financeira</h3>
+        <p>Planejamento estratégico para decisões seguras.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="atendimento">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:30px;">Solicite seu Atendimento</h2>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" placeholder="Nome completo" required>
+      <input type="tel" placeholder="Telefone / WhatsApp" required>
+      <input type="email" placeholder="E-mail" required>
+      <select required>
+        <option value="">Selecione o serviço</option>
+        <option>Crédito pessoal</option>
+        <option>Financiamento</option>
+        <option>Consultoria financeira</option>
+      </select>
+      <textarea rows="4" placeholder="Descreva sua necessidade"></textarea>
+      <button class="btn" type="submit">Enviar Solicitação</button>
+    </form>
+  </div>
+</section>
+
+<section id="levantamento" style="background: var(--white);">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:30px;">Levantamento de Informações</h2>
+    <form onsubmit="enviarLevantamento(event)">
+      <input placeholder="Nome completo" required>
+      <input placeholder="CPF" required>
+      <input placeholder="RG" required>
+      <input type="date" required>
+      <input placeholder="Profissão" required>
+      <input placeholder="Renda Bruta" required>
+      <input placeholder="Renda Familiar" required>
+      <input placeholder="Telefone" required>
+      <input type="email" placeholder="E-mail" required>
+      <input placeholder="Escolaridade" required>
+      <input placeholder="Estado Civil" required>
+      <input placeholder="Naturalidade" required>
+      <input placeholder="Modelo do veículo (Carro ou Moto)" required>
+      <input placeholder="Ano do veículo" required>
+      <textarea rows="3" placeholder="Endereço atual" required></textarea>
+      <button class="btn" type="submit">Enviar Levantamento</button>
+    </form>
+  </div>
+</section>
+
+<a href="https://wa.me/5591988158247" target="_blank" class="floating-btn whatsapp">WhatsApp</a>
+<a href="#levantamento" class="floating-btn levantamento-btn">Levantamento</a>
+
+<footer>
+  © <span id="ano"></span> Ramos Soluções Financeiras. Todos os direitos reservados.
+</footer>
+
+<script>
+document.getElementById("ano").innerText = new Date().getFullYear();
+
+function enviarFormulario(e){
+  e.preventDefault();
+  window.location.href = "mailto:Uchoar08@gmail.com";
+}
+
+function enviarLevantamento(e){
+  e.preventDefault();
+  window.location.href = "mailto:Uchoar08@gmail.com";
+}
+</script>
+
+</body>
+</html>
